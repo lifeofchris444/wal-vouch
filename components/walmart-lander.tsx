@@ -29,31 +29,31 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox.",
+    d: "Delivered to your inbox in time for Black Friday and Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Groceries & Essentials",
-    d: "Pantry staples, fresh produce, and household basics.",
+    t: "Thanksgiving Meals",
+    d: "Turkey, stuffing, cranberry sauce, pies, and all the sides.",
     icon: "M5 9h14l-1.5 11h-11L5 9z M9 9V6a3 3 0 016 0v3 M10 13v4 M14 13v4",
   },
   {
-    t: "Tech & Electronics",
-    d: "TVs, tablets, headphones, and smart devices.",
+    t: "Black Friday Deals",
+    d: "Big savings on TVs, laptops, headphones, and smart devices.",
     icon: "M3 5h18v11H3z M8 20h8 M12 16v4",
   },
   {
-    t: "Home & Kitchen",
-    d: "Cookware, bedding, storage, and small appliances.",
-    icon: "M3 11l9-7 9 7 M5 10v10h14V10 M10 20v-6h4v6",
+    t: "Christmas Decor",
+    d: "Trees, lights, ornaments, wreaths, and stockings.",
+    icon: "M12 3l5 6h-3l4 5h-3l4 5H5l4-5H6l4-5H7l5-6z M12 19v2",
   },
   {
-    t: "Toys & Games",
-    d: "Building sets, board games, and outdoor play.",
-    icon: "M6 9h12a4 4 0 010 8H6a4 4 0 010-8z M9 13h2 M10 12v2 M16 12h.01 M17.5 14h.01",
+    t: "Christmas Gifts",
+    d: "Top toys, gadgets, and gifts for everyone on your list.",
+    icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
 ]
 
@@ -249,21 +249,17 @@ export default function WalmartRewardLander() {
           style={{ backgroundColor: BLUE_DEEP, animationDelay: "-6s" }}
         />
         <div className="drifter left-[8%] top-[30%]">
+          <Icon d="M3 12V4h8l10 10-8 8L3 12z M7.5 7.5h.01" color="#fff" className="w-8 h-8" />
+        </div>
+        <div className="drifter right-[10%] top-[18%]" style={{ animationDelay: "-3s" }}>
+          <Icon d="M12 3l5 6h-3l4 5h-3l4 5H5l4-5H6l4-5H7l5-6z M12 19v2" color="#fff" className="w-9 h-9" />
+        </div>
+        <div className="drifter left-[16%] bottom-[12%]" style={{ animationDelay: "-5s" }}>
           <Icon
-            d="M12 3l2.2 4.9L19 9l-4 3.4 1.3 5.1L12 14.8 7.7 17.5 9 12.4 5 9l4.8-1.1z"
+            d="M12 3v18 M4.2 7.5l15.6 9 M4.2 16.5l15.6-9 M9.5 4.5L12 6l2.5-1.5 M9.5 19.5L12 18l2.5 1.5"
             color="#fff"
             className="w-8 h-8"
           />
-        </div>
-        <div className="drifter right-[10%] top-[18%]" style={{ animationDelay: "-3s" }}>
-          <Icon
-            d="M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18"
-            color="#fff"
-            className="w-9 h-9"
-          />
-        </div>
-        <div className="drifter left-[16%] bottom-[12%]" style={{ animationDelay: "-5s" }}>
-          <Icon d="M6 7h12l1 14H5L6 7z M9 7a3 3 0 016 0" color="#fff" className="w-8 h-8" />
         </div>
 
         <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-20 md:pt-20 md:pb-24 text-center">
@@ -276,8 +272,8 @@ export default function WalmartRewardLander() {
               {"The Walmart Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on groceries, tech, home essentials, and everyday
-              finds.
+              Discover how shoppers are unlocking hidden discount codes on Thanksgiving meals, Black Friday deals,
+              Christmas decor, and Christmas gifts.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -347,7 +343,7 @@ export default function WalmartRewardLander() {
               Unlock rewards
             </div>
             <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-              What You Can Do With Your Discount
+              What You Can Do With Your Discount This Holiday Season
             </h2>
           </div>
 
@@ -478,8 +474,8 @@ export default function WalmartRewardLander() {
               Ready to Start Saving?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code. Your savings are just a few clicks
-              away.
+              Join thousands of shoppers who have already claimed their discount code. Your holiday savings are just a few
+              clicks away.
             </p>
           </div>
 

@@ -13,7 +13,7 @@ const SITE_URL = "https://www.walmartdiscounts.com"
 const SITE_NAME = "Walmart Discounts"
 const TITLE = "The Walmart Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on groceries, tech, home essentials, and everyday finds. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Thanksgiving meals, Black Friday deals, Christmas decor, and Christmas gifts. Complete 5+ deals in five simple steps and get your discount delivered to your inbox in time for Black Friday and Christmas."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,15 @@ export const metadata: Metadata = {
     "Walmart promo code",
     "Walmart discounts",
     "Walmart deals",
-    "Walmart rewards program",
-    "grocery and essentials deals",
-    "tech and electronics deals",
-    "home and kitchen deals",
-    "toys and games deals",
+    "Walmart Black Friday deals",
+    "Walmart Black Friday discount code",
+    "Walmart Thanksgiving meal deals",
+    "Thanksgiving meal deals",
+    "Black Friday deals",
+    "Walmart Christmas decor deals",
+    "Christmas decorations discount",
+    "Walmart Christmas gift deals",
+    "Christmas gifts discount code",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -61,7 +65,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1024,
         height: 1024,
-        alt: "A grocery bag of fresh produce, a flat-screen TV, wireless earbuds, an air fryer, a cookware set, and a building block set floating on a blue background",
+        alt: "A roast Thanksgiving turkey, a flat-screen TV, a decorated Christmas tree with ornaments, and wrapped Christmas gifts with yellow price tags floating on a blue background",
       },
     ],
   },

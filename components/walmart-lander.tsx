@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 
-const AFFILIATE_LINK = "https://giftclick.org/aff_c?offer_id=1405&aff_id=26188"
+const AFFILIATE_LINK = "https://linkthem.net/?offer_id=3004&aff_id=26188"
 
 const BLUE = "#0071CE"
 const BLUE_DEEP = "#004C8C"
@@ -29,19 +29,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered to your inbox in time for Black Friday and Christmas.",
+    d: "Delivered to your inbox in time for Cyber Monday and Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Thanksgiving Meals",
-    d: "Turkey, stuffing, cranberry sauce, pies, and all the sides.",
-    icon: "M5 9h14l-1.5 11h-11L5 9z M9 9V6a3 3 0 016 0v3 M10 13v4 M14 13v4",
-  },
-  {
-    t: "Black Friday Deals",
+    t: "Cyber Monday Deals",
     d: "Big savings on TVs, laptops, headphones, and smart devices.",
     icon: "M3 5h18v11H3z M8 20h8 M12 16v4",
   },
@@ -272,7 +267,7 @@ export default function WalmartRewardLander() {
               {"The Walmart Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Thanksgiving meals, Black Friday deals,
+              Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals,
               Christmas decor, and Christmas gifts.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
@@ -347,7 +342,7 @@ export default function WalmartRewardLander() {
             </h2>
           </div>
 
-          <div className="mt-12 grid sm:grid-cols-2 gap-5 text-left">
+          <div className="mt-12 grid md:grid-cols-3 gap-5 text-left">
             {CATEGORIES.map((c, i) => (
               <div
                 key={c.t}

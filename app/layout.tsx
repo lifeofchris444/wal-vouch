@@ -13,7 +13,7 @@ const SITE_URL = "https://www.walmartdiscounts.com"
 const SITE_NAME = "Walmart Discounts"
 const TITLE = "The Walmart Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Thanksgiving meals, Black Friday deals, Christmas decor, and Christmas gifts. Complete 5+ deals in five simple steps and get your discount delivered to your inbox in time for Black Friday and Christmas."
+  "Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals, Christmas decor, and Christmas gifts. Complete 5+ deals in five simple steps and get your discount delivered to your inbox in time for Cyber Monday and Christmas."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,10 @@ export const metadata: Metadata = {
     "Walmart promo code",
     "Walmart discounts",
     "Walmart deals",
-    "Walmart Black Friday deals",
-    "Walmart Black Friday discount code",
-    "Walmart Thanksgiving meal deals",
-    "Thanksgiving meal deals",
-    "Black Friday deals",
+    "Walmart Cyber Monday deals",
+    "Walmart Cyber Monday discount code",
+    "Cyber Monday deals",
+    "Cyber Monday tech deals",
     "Walmart Christmas decor deals",
     "Christmas decorations discount",
     "Walmart Christmas gift deals",
@@ -53,6 +52,14 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -63,9 +70,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1024,
-        height: 1024,
-        alt: "A roast Thanksgiving turkey, a flat-screen TV, a decorated Christmas tree with ornaments, and wrapped Christmas gifts with yellow price tags floating on a blue background",
+        width: 1376,
+        height: 768,
+        alt: "A flat-screen TV, a laptop, a decorated Christmas tree with ornaments, and wrapped Christmas gifts with yellow price tags floating on a blue background",
       },
     ],
   },
@@ -96,7 +103,7 @@ export default function RootLayout({
     <html lang="en" className="bg-white">
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )

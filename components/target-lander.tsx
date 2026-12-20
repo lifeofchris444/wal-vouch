@@ -337,16 +337,9 @@ export default function TargetRewardLander() {
             <CTAButton dark large>
               Claim My Gift Card
             </CTAButton>
-            <p className="flex max-w-sm items-start justify-center gap-0 text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
-              <img
-                src="/images/walmart-spark.png"
-                alt=""
-                width={14}
-                height={16}
-                className="mt-px mr-1 h-3.5 w-auto shrink-0"
-              />
-              <span>Complete 4-5 deals fully to unlock your $750 gift card. Ensure every task is completed until the very end.</span>
-            </p>
+<p className="max-w-sm text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
+  Complete 4-5 deals fully to unlock your $750 gift card. Ensure every task is completed until the very end.
+  </p>
             <div className="flex flex-col items-center gap-2">
               <div className="flex -space-x-2">
                 {AVATARS.map((a) => (

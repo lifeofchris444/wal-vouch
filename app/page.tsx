@@ -1,9 +1,9 @@
-import WalmartRewardLander from "@/components/walmart-lander"
+import TargetRewardLander from "@/components/target-lander"
 
 export default function Home() {
   return (
     <main>
-      <WalmartRewardLander />
+      <TargetRewardLander />
     </main>
   )
 }

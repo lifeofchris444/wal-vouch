@@ -9,11 +9,11 @@ const inter = Inter({
   variable: "--font-inter",
 })
 
-const SITE_URL = "https://www.walmartdiscounts.com"
-const SITE_NAME = "Walmart Discounts"
-const TITLE = "The Walmart Discounts They Don't Advertise"
+const SITE_URL = "https://www.targetdiscounts.com"
+const SITE_NAME = "Walmart $750 Gift Card"
+const TITLE = "Walmart Gift Card"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on TVs, laptops, decorations, kitchen essentials, and Christmas gifts. Complete 5+ deals in five simple steps and get your discount delivered to your inbox in time for Christmas."
+  "Follow the steps below to receive your $750 gift card. Complete each step to qualify. Verification is required before your $750 gift card is issued."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,20 +21,19 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Walmart discount code",
+    "Walmart $750 gift card",
     "Walmart promo code",
-    "Walmart discounts",
+    "Walmart $750 gift cards",
     "Walmart deals",
-    "Walmart Christmas deals",
-    "Walmart Christmas discount code",
-    "Walmart holiday season deals",
-    "Walmart TV and laptop deals",
-    "Walmart Christmas decor deals",
-    "Christmas decor discount code",
-    "Walmart Christmas gift deals",
-    "Christmas gifts discount code",
-    "Walmart home and kitchen deals",
-    "kitchen appliances discount code",
+    "Walmart $750 gift card program",
+    "Walmart holiday savings",
+    "phones",
+    "game consoles",
+    "smart devices",
+    "home essentials",
+    "groceries",
+    "household essentials",
+    "holiday shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -54,14 +53,6 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
-  icons: {
-    icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/apple-icon.png",
-  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -72,9 +63,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1376,
-        height: 768,
-        alt: "A flat-screen TV, a laptop, an air fryer, a decorated tree with ornaments, and wrapped gifts with yellow price tags floating on a blue background",
+        width: 1024,
+        height: 1024,
+        alt: "A flat-screen TV, ornaments, a wrapped gift, and a stocking on a red background",
       },
     ],
   },
@@ -84,16 +75,25 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: ["/og-image.png"],
   },
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   other: {
     "apple-mobile-web-app-title": SITE_NAME,
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: "#0071CE",
+  themeColor: "#FFFFFF",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
+  userScalable: true,
 }
 
 export default function RootLayout({
@@ -102,8 +102,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-white">
-      <body className={`${inter.variable} font-sans antialiased`}>
+    <html lang="en" className={inter.variable} style={{ backgroundColor: "#FFFFFF", colorScheme: "light" }}>
+      <body className="font-sans antialiased" style={{ backgroundColor: "#FFFFFF", color: "#111213" }}>
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>

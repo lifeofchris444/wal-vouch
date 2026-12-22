@@ -10,31 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.targetdiscounts.com"
-const SITE_NAME = "Walmart $750 Gift Card"
-const TITLE = "Walmart Gift Card"
+const SITE_NAME = "Walmart Discounts"
+const TITLE = "Walmart Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $750 gift card. Complete each step to qualify. Verification is required before your $750 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on phones, tablets, game consoles, home essentials, groceries and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Walmart $750 gift card",
-    "Walmart promo code",
-    "Walmart $750 gift cards",
-    "Walmart deals",
-    "Walmart $750 gift card program",
-    "Walmart holiday savings",
-    "phones",
-    "game consoles",
-    "smart devices",
-    "home essentials",
-    "groceries",
-    "household essentials",
-    "holiday shopping deals",
-  ],
+  keywords: ["Walmart discounts", "Walmart deals", "Walmart discount program", "Walmart savings", "phones", "tablets", "game consoles", "home essentials", "trending picks", "groceries", "household essentials", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -60,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1024,
-        height: 1024,
-        alt: "A flat-screen TV, ornaments, a wrapped gift, and a stocking on a red background",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.png"],
   },
   icons: {
     icon: [

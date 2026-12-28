@@ -5,7 +5,7 @@ import { useState } from "react"
 // ─────────────────────────────────────────────────────────────
 //  QUICK SETUP — edit these two values
 // ─────────────────────────────────────────────────────────────
-const AFFILIATE_LINK = "https://giftclick.org/?offer_id=3004&aff_id=26188"
+const AFFILIATE_LINK = "https://giftclick.org/?offer_id=3291&aff_id=26188"
 
 const BLUE = "#0071CE"
 const BLUE_DEEP = "#004F9A"
